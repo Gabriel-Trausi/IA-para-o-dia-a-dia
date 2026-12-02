@@ -54,34 +54,89 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Utilizei meu trabalho atual, manutenção de aeronaves, informei as falhas mais presentes no meu dia a dia para ela escrever um relatorio de falhas, consultando o manual da aeronave, modelo escolhido foi o B-737 Max 8 e NG
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Utilizei o kit de reunião para uma apresentação semanal e soluções encontradas, como prevenir a falha e como lidar com ela, sendo na manutenção ou na liberação MEL prevista no manual da aeronave.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Quero chegar preparado para uma apresentação.
+
+OBJETIVO
+Trabalho atualmente na area de manutenção de aeronaves, vou para uma reunião com meus  superiores referente a manutenção das aeronaves B-737 Max 8 e NG; preciso de detalhes da manutenção dessa nave, referencias em manual e como identificar falhas, me traga 3 panes frequentes.
+
+CONTEXTO
+Será uma reunião de desempenho, onde será avaliado a qualidade de pesquisa e as referencias no manual.
+
+RECURSOS
+Pode pesquisar no google ou no próprio manual do Boeing, no site myboeingfleet
+
+LIMITES
+Antes de gerar uma reposta, me consulte, me diga a pane que utilizou, ata em que ela se encontra, e como resolver, step by step
+
+SUCESSO
+preciso que vc traga o maxio de detalhes possiveis para essa reunião, contendo o modelo de aeronave abordado, qual pane, quando deu a falha e como a manutenção vai agir.
+
+Organize a entrega em:
+1. contexto;
+2. pauta;
+3. pontos de atenção;
+4. dúvidas;
+5. próximos passos.
+Antes de executar ações externas, peça minha aprovação.
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Minhas definições para a pesquisa:
+Aeronaves: ambos
+Motorização: ambos
+Documentação: publicos
+Autorização: sim
+Informações adicionais: As falhas recorrentes são no motor, vazamento de oleo, PRSOV e a TCV
+Pode avançar com a pesquisa das três panes.
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+1. Contexto
+Modelos abordados:
+- Boeing 737 NG — incluindo 737-700, -800 e -900, conforme aplicável.
+- Boeing 737 MAX 8.
+Documentação técnica que pretendo utilizar:
+Manual	Aplicação
+AMM	Aircraft Maintenance Manual — procedimentos de manutenção.
+FIM	Fault Isolation Manual — isolamento de falhas.
+TSM	Trouble Shooting Manual — pesquisa de panes, quando aplicável à documentação da frota.
+WDM	Wiring Diagram Manual — diagramas elétricos.
+SWPM	Standard Wiring Practices Manual — práticas de manutenção de fiação.
+IPC	Illustrated Parts Catalog — identificação de componentes e peças.
+MEL	Minimum Equipment List — condições de despacho com equipamentos inoperantes.
+
+Também utilizaremos a classificação ATA 100/ATA iSpec 2200 para localizar os capítulos correspondentes.
+2. Pauta proposta
+Minha sugestão é selecionar três ocorrências técnicas, com esta estrutura:
+1. Descrição da pane: o que aconteceu e em quais condições.
+2. Modelo afetado: 737 NG ou MAX 8.
+3. ATA Chapter: capítulo relacionado ao sistema.
+4. Identificação: mensagens de falha, indicações no cockpit, BITE e sintomas observáveis.
+5. Referência documental: manual e tarefa aplicável.
+6. Diagnóstico: sequência de investigação.
+7. Ação corretiva: procedimento de manutenção, inspeções e testes.
+8. Liberação: verificações e documentação necessárias antes do retorno ao serviço.
+3. Pontos de atenção
+- Não assumir que um procedimento do 737 NG é aplicável ao MAX 8.
+- Não utilizar números de tarefas AMM ou FIM sem confirmar sua correspondência na revisão vigente.
+- Diferenciar falha efetiva de componente, falha intermitente, indicação falsa e problema de fiação.
+- Não confundir uma ocorrência frequente em relatos de operadores com uma taxa de falha comprovada.
+- Não apresentar procedimentos de manutenção como instruções executáveis sem consultar a documentação aprovada da aeronave.
 ```
 
-### O Plano da IA
+Plano de IA e o resultado: Abaixo vou deixar um link para a conversa, por ser um documento muito extenso, prefiro deixar para os interessados terem acesso do que a um print
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
-
-### O Resultado
-
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Link: https://chatgpt.com/share/6b103242-e4e0-83e9-8746-1c6f83c77d9a
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Facilita bastante coisa no dia a dia, a IA literalmente se assemelha a um copiloto na nossas vidas.
